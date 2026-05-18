@@ -1,0 +1,7 @@
+win7 thif [backspace]  down py may 
+ [ctrl_l] \x16 [ctrl_l] \x16git init
+git git
+vmvm [ctrl_l] \x03\x03 [ctrl_l]  [shift] \x16 [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [ctrl_l] \x16
+
+git add 
+git add .
