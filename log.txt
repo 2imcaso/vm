@@ -59,3 +59,90 @@ nhuw [backspace] ngm [backspace]  ma an vay roi thi no se luu file log o dau
 nhung moi lan mo lai deu phai tat v thi lo mat 
  [alt_l]  [tab]  [tab]  [tab]  [alt_l]  [tab]  [ctrl_l] \x16 [alt_l]  [tab]  [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x16 [alt_l]  [tab]  [tab]  [ctrl_l] \x03 [alt_l]  [tab] 
  [ctrl_l] \x16.pdf [alt_l]  [tab]  [up]  [up]  [up]  [up] 
+ [up]  [up]  [up]  [up] 
+ [up]  [up]  [up]  [up]  [left] 1 [right] 
+ [up]  [up]  [up]  [up] 
+ [alt_l]  [tab]  [tab]  [tab]  [alt_l]  [tab]  [num_lock] thuaa [backspace] anf keg [backspace] ylogger
+ [alt_l]  [tab]  [alt_l]  [tab]  [tab]  [alt_l]  [tab]  [tab]  [tab] nos bij  [ctrl_l] \x16lalawpj 2 laanf 
+ [alt_l]  [tab]  [tab] k phair nos dos [backspace] o 2 casi keyy [backspace] logger chayj x [backspace] song sog [backspace] ng 
+ [alt_l]  [tab]  [alt_l]  [tab]  [tab]  [tab] note
+
+<101>.  [shift] RANSOM [backspace]  [backspace] SOMEWA [backspace] e [backspace] are
+ [alt_l]  [tab]  [alt_l]  [tab] ms17 - 010
+se [backspace] hell
+ [alt_l]  [tab]  [alt_l]  [tab]  [ctrl_l] \x16 [alt_l]  [tab]  [alt_l]  [tab] 
+ [ctrl_l] \x16 [ctrl_l] \x03 [alt_l]  [tab]  [alt_l]  [tab]  [tab]  [tab]  [alt_l]  [tab]  [alt_l]  [tab]  [alt_l]  [tab]  [tab]  ---win [backspace]  [backspace]  [backspace] wwin  [backspace]  [alt_l]  [tab]  [tab]  [tab] 7
+<102>
+ [backspace] . [alt_l]  [tab]  [tab]  [tab]  [alt_l]  [tab]  [shift] CYP [backspace]  [backspace] rpyto [shift] JACKIng
+ [alt_l]  [tab]  [alt_l]  [tab]  [ctrl_l] \x16 [ctrl_l] \x1a [alt_l]  [tab]  [alt_l]  [tab]  [ctrl_l] \x16 [backspace]  [backspace] <99><96> [ctrl_l]  [ctrl_l] \x03 [alt_l]  [tab]  [tab]  [num_lock]  [ctrl_l] \x03 [alt_l]  [tab]  [alt_l]  [tab] thuaanf [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace] thuaanf nghe lesn maf 
+ [alt_l]  [tab]  [num_lock]  [ctrl_l] \x03 [alt_l]  [tab]  [alt_l]  [tab]  [tab]  [num_lock]  [alt_l]  [tab]  [ctrl_l] \x01\x03 [alt_l]  [tab]  [tab]  [ctrl_l] \x16 [backspace] 
+ [alt_l]  [tab]  [alt_l]  [tab]  [tab] gua [backspace]  [backspace] iar laapj hui 
+ [alt_l]  [tab]  [tab]  [tab]  [tab]  [alt_l]  [tab]  [tab]  [alt_l]  [tab]  [tab]  [tab]  [alt_l]  [tab] 
+ [ctrl_l] \x03 [ctrl_l] \x16 [ctrl_l] \x01\x03 [alt_l]  [tab]  [alt_l]  [tab]  [alt_l]  [tab]  [ctrl_l] \x16 [alt_l]  [tab]  [alt_l]  [tab]  [tab]  [alt_l]  [tab]  [alt_l]  [tab]  [alt_l]  [tab]  [alt_l]  [tab]  [tab]  [num_lock]  [ctrl_l] \x16 [alt_l]  [tab]  [num_lock]  [alt_l]  [tab]  [num_lock]  [num_lock]  [num_lock] um
+ [num_lock]  [tab]  [tab]  [ctrl_l] \x16casi log4shell nayf bij sao maf monkey k chayj v 
+ [alt_l]  [tab]  [ctrl_l] \x16vv thif cais naof xaisf dudwocj 
+smb  [ctrl_l] \x01 [backspace] huong dan smb tren monkey 
+ [alt_l]  [tab] mays laf wwin10 looix nayf k lamf dudwojc 
+ [alt_l]  [tab]  [alt_l]  [tab]  [ctrl_l] \x01 [backspace] monkey inffe  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [left]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [ctrl_l] \x16smb exp [backspace] xploit roi minh lam duoc gi 
+tuwf smb exxploit ma [backspace] inhf cos theer lamf theme gif k 
+ [alt_l]  [tab] thuw [backspace]  [backspace]  [backspace] baay giwof [backspace]  [backspace] owf mays kali cos theer mowr dduwocj wwin10 thoong quas [backspace] a smb k 
+ [alt_l]  [tab] smb thoong [backspace]  [backspace]  [backspace]  [backspace]  [backspace] laf gif vaf nos cos ys nghiaxx  [backspace]  [backspace] x gif 
+vd [backspace]  [backspace] tuwf masy kali laays coongr smb ddos thif minhf lamf gif tiepes 
+ [alt_l]  [tab] thuwr quets qua mays wwin 7 xem 
+ [alt_l]  [tab]  [ctrl_l] \x03thuwr cho keyy [backspace] loggrt [backspace]  [backspace] er vafo startui [backspace] p di 
+dunfg masy kali vaf b [backspace] quets dduwojc masy mucj tieue cos loox hoongr smb 
+theeme [backspace]  [backspace] em keyloog [backspace]  [backspace] gger vafo set [backspace]  [backspace] tartup tuwf mays kali thuwr 
+c1 vowis c2 khacs gif nhau 
+ddaya thuoocj la [backspace] a [backspace] oaij malware gif 
+ [ctrl_l] \x03 [ctrl_l] \x03 [ctrl_l] \x16 [print_screen]  [ctrl_l] \x16 [ctrl_l] \x16huhuownsg daanx 
+ip kali <97><105><98><110><97><102><104><110><97><97><96><110><97><98><105> ip nanj nhana <97><105><98><98><110><97> [backspace]  [backspace]  [backspace] <110><97><102><104><110><97><97><96><110><97><99><102>
+ [alt_l]  [alt_l]  [alt_l]  [tab]  [alt_l]  [tab]  [tab]  [alt_l]  [tab]  [alt_l]  [tab]  [ctrl_l] \x16chuwa cos lhost maf sao nos voo mays b [backspace] najn nhaan r 
+ [alt_l]  [tab] chuwa cos rhost 
+ [alt_l]  [tab]  [alt_l]  [tab]  [alt_l]  [tab]  [num_lock]  [alt_l]  [tab]  [num_lock]  [ctrl_l] \x03 [alt_l]  [tab]  [alt_l]  [tab]  [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l]  [ctrl_l] \x16 [alt_l]  [tab]  [ctrl_l] \x16sao k thaays ns [backspace] os guwir nhir 
+ [ctrl_l] \x16 [alt_l]  [tab]  [ctrl_l] \x16ssao k thaays nos guwir nhir 
+ [alt_l]  [tab]  [ctrl_l] \x16 [ctrl_l] \x16k guwir 
+ [alt_l]  [tab] banj huwongs danax minfh tuwf khucs exxploit did 
+ [alt_l]  [tab] tows dungdf [backspace]  [backspace]  [backspace]  [backspace] dugnf  [backspace]  [backspace]  [backspace]  [backspace] ngf ms17 ddeer voo r 
+ [alt_l]  [tab]  [alt_l]  [tab]  [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x03 [ctrl_l] \x03 [alt_l]  [tab]  [num_lock]  [num_lock]  [num_lock]  [ctrl_l] \x03 [num_lock]  [ctrl_l]  [ctrl_l] \x03 [alt_l]  [tab]  [num_lock]  [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x03 [alt_l]  [tab]  [num_lock]  [ctrl_l] \x03 [ctrl_l]  [ctrl_l]  [ctrl_l] \x03 [alt_l]  [tab]  [num_lock]  [alt_l]  [tab]  [alt_l]  [tab]  [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x03 [ctrl_l]  [alt_l]  [tab] not
+
+
+
+3. --- win 7 
+ms17 
+ps
+migate [left]  [left]  [left] r [right]  [right]  [right] 
+key [shift] san [backspace]  [backspace] can [shift] _
+<98>.
+<99>.
+<100>.
+ [ctrl_l] \x03 [alt_l]  [tab]  [alt_l]  [tab]  [tab]  [tab]  [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x03 [ctrl_l] \x03 [alt_l]  [tab]  [alt_l]  [tab]  [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l]  [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x03 [alt_l]  [tab]  [print_screen]  [ctrl_l] \x16hhuong dan dung ms17 
+ [alt_l]  [tab]  [alt_l]  [tab]  [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x03 [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x16 [alt_l]  [tab]  [ctrl_l] \x03 [ctrl_l] \x03<97><110>
+ [backspace]  [backspace] ms17
+ win 2008 [ctrl_l]  [ctrl_l] \x03 [alt_l]  [tab] cmd  [shift] :  [ctrl_l] \x16
+meterperte  [shift] >  [shift] :  [alt_l]  [tab]  [alt_l]  [tab]  [ctrl_l] \x16 [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace] 
+ [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x16 [alt_l]  [tab]  [alt_l]  [tab]  [alt_l]  [tab]  [alt_l]  [tab]  [alt_l]  [tab]  [tab]  [ctrl_l] \x03 [alt_l]  [tab]  [print_screen]  [ctrl_l] \x16 [print_screen]  [ctrl_l] \x16huw [backspace] ong dan 
+ [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x16
+ [ctrl_l] \x16
+ [ctrl_l] \x16
+ [ctrl_l] \x1a\x1a [ctrl_l] \x16
+ [ctrl_l] \x16
+ [ctrl_l] \x16<97><105><98><110><97><102><104><110><97><97><96><110><97><98><105>
+ [ctrl_l] \x16
+--scee [backspace]  [backspace] reenh [backspace] shot
+--keyscan
+ winser 2008 [left]  [left]  [left]  [left]  [left]  [left]  [left]  [left]  [left]  [right] dow  [right]  [right]  [right] ver [ctrl_l] \x13labm [backspace]  malware
+github [backspace] b. [backspace] .com [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [ctrl_l]  [alt_l]  [tab]  [print_screen]  [print_screen]  [ctrl_l] \x16ttheo lab4 thif [backspace]  lam sao de keo log ve 
+vaay [backspace]  [backspace] y co gang keo log ve di 
+too [backspace] i dax [backspace]  tao file checkl [backspace]  kegg [backspace]  [backspace] ul [backspace]  [backspace] yloo [backspace] gger rooif [backspace]  [backspace]  [backspace] i gio them gi nua de auto keo fi [backspace]  [backspace] log ve 
+ [ctrl_l] \x16laa [backspace] y [ctrl_l] \x01 [backspace] gui log ve emai [backspace] il 
+chir [backspace]  co 1 email thif  [backspace]  [backspace]  no se gui di dau 
+gmlamf [backspace]  gi co muc mat khau ung dung nhi 
+ [ctrl_l] \x03keylogger2
+ [ctrl_l] \x16 [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x16 [backspace] app [alt_l]  [tab] rkff [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace] cepl puel [backspace] y snbg [ctrl_l] \x13 [ctrl_l] \x13\x13 [alt_l]  [tab]  [ctrl_l] \x13\x13\x13\x13\x13h pyinstall nua 
+ [right] .py
+ [cmd] r [ctrl_l] \x16 [left]  [left]  [left] 2
+ [ctrl_l] \x03 [ctrl_l] \x03 [ctrl_l] \x16 [shift] TAILIEUATTT@ [backspace] @ [backspace] <98>
+ [ctrl_l]  [ctrl_l] \x18 [ctrl_l] \x16 [ctrl_l] \x16 [ctrl_l] \x18 [ctrl_l] \x16 [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x16 [ctrl_l] \x1a [ctrl_l] \x16.exe
+ [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x16.pdf [ctrl_l] \x13add archiver nua 
+ [alt_l]  [tab] dung cai din [backspace]  [backspace]  [backspace] gi la chi ve  [shift] %temp a 
+ [ctrl_l] \x16 [up]  [up]  [up]  [up] 
