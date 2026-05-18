@@ -50,3 +50,12 @@ vawn [backspace]  [backspace]  [backspace] ca [backspace] hayj laf nos vawng 2 f
  [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x16
  [media_volume_down]  [media_volume_down]  [media_volume_down]  [media_volume_down]  [media_volume_down]  [media_volume_down]  [media_volume_down]  [media_volume_down]  [ctrl_l] \x03 [alt_l]  [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x16.pdg [backspace] f [backspace]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [right]  [backspace]  [ctrl_l] \x16 [alt_l]  [tab]  [up]  [up]  [up]  [up] 
  [up]  [up]  [up]  [up]  [up]  [up]  [up]  [up]  [up] 
+ [up]  [up]  [up]  [up]  [up]  [up]  [up]  [up]  [up] 
+ [up]  [up]  [up]  [up]  [up]  [left] <98> [right] 
+ [up]  [up]  [up]  [up]  [up] 
+ [alt_l]  [tab]  [tab]  [ctrl_l] \x16nayf [backspace]  la sao ban viet code gi v 
+nhuw [backspace] ngm [backspace]  ma an vay roi thi no se luu file log o dau 
+ [alt_l]  [tab] nhma nayx [backspace]  toi co clicl [backspace] k vao override roi a ma no van bat  [backspace]  [backspace]  [backspace]  [backspace] bi loi chay 
+nhung moi lan mo lai deu phai tat v thi lo mat 
+ [alt_l]  [tab]  [tab]  [tab]  [alt_l]  [tab]  [ctrl_l] \x16 [alt_l]  [tab]  [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x16 [alt_l]  [tab]  [tab]  [ctrl_l] \x03 [alt_l]  [tab] 
+ [ctrl_l] \x16.pdf [alt_l]  [tab]  [up]  [up]  [up]  [up] 
