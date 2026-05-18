@@ -5,3 +5,28 @@ vmvm [ctrl_l] \x03\x03 [ctrl_l]  [shift] \x16 [backspace]  [backspace]  [backspa
 
 git add 
 git add .
+git upload master
+ [ctrl_l]  [ctrl_l] \x03 [ctrl_l]  [right]  master
+ [cmd]  [cmd]  [cmd]  [print_screen]  [ctrl_l] \x16 [alt_l]  [tab]  [ctrl_l]  [shift] \x16
+ [ctrl_l] \x03 [print_screen]  [ctrl_l] \x16cos [backspace]  the dung ms17 de chay ma 
+ok van hanh bang link huong dan chi tiet  [shift_r] 
+may attach [backspace] k la kali may bi nghe len la win 7 
+toi taoj [backspace]  duoc file exe cho may win 7 roi 
+victim laf [backspace]  may nay nhan minh se tu may kali tao 1 fiel [backspace]  [backspace] le shortcut [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace] ort [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace] link de lua victim bam vao roi minj [backspace] h se keylogger no chu 
+nguyj [backspace]  trang thay shorcut co duoc k 
+ [alt_l]  [tab]  [num_lock]  [num_lock] shoe [backspace] rtcut thi duogn [backspace]  [backspace]  [backspace]  [backspace]  [backspace] duoi .lam [backspace]  gi 
+ [num_lock]  [num_lock]  [num_lock]  [num_lock]  [num_lock]  [num_lock] cac an 1 file trong fl [backspace] older w [backspace] kali
+caac [backspace]  [backspace] achs aanr hide as 
+ [num_lock]  [num_lock] xong toi [backspace]  [backspace]  [backspace] roi h tao link tren kali roi cho wwindow thu xem 
+ [num_lock] emble, [backspace] m [num_lock]  [shift] TAILIEUATTTT
+ [shift] TAILIEUATTT
+ [alt_l]  [tab]  [tab]  [alt_l]  [tab]  [tab]  [tab] tailieu att
+t
+ [ctrl_l] \x03 [ctrl_l] \x16 [alt_l]  [tab]  [ctrl_l]  [shift] \x16 [alt_l]  [tab]  [tab]  [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x16pdf [ctrl_l] \x13 [alt_l]  [tab]  [left] .
+ [left]  [right]  [backspace]  [alt_l]  [tab]  [alt_l]  [tab]  [alt_l]  [tab]  [tab] .lnk
+ [delete]  [ctrl_l] \x03 [alt_l]  [tab]  [up]  [up]  [up]  [up]  [up]  [up]  [up]  [up]  [up]  [up]  [up]  [up]  [up]  [up]  [up]  [up]  [up]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace]  [backspace] 
+ [up]  [up]  [up]  [up]  [up] 
+ [up]  [up]  [up]  [up]  [up]  [up]  [up]  [up]  [up]  [up]  [up] 
+ [up]  [up]  [up]  [up] 
+ [up]  [up]  [up]  [up]  [up]  [up]  [up]  [up] 
+git add .
