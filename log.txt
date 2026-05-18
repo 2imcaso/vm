@@ -30,3 +30,14 @@ t
  [up]  [up]  [up]  [up] 
  [up]  [up]  [up]  [up]  [up]  [up]  [up]  [up] 
 git add .
+ [up]  [up]  [up]  [up] 
+ [up]  [up]  [up]  [up]  [up]  [up]  [up]  [up]  [up]  [up]  [left] 11 [right] 
+ [up]  [up]  [up]  [up]  [up] 
+ [ctrl_l]  [alt_l]  [tab]  [num_lock]  [print_screen] huong dan 
+quan trong laf [backspace] af wwin7 nos k loa  [backspace] d dduwojc python mowis 
+ [alt_l]  [tab] 
+ [alt_l]  [tab] neesu xaif 2 [backspace] wwin 10 thif sao 
+nhuwng ddeens lucs laays duwx loe [backspace]  [backspace] ieuej veef cos khos k 
+huwonsg daanx laij cuj theer vaf cho huowngs did chwus t [backspace]  [backspace]  [backspace]  tooi thaays shortcut hoiw khos chayj r 
+ [alt_l]  [tab]  [alt_l]  [tab]  [cmd]  [print_screen]  [ctrl_l] \x16a [backspace]  [ctrl_l] \x03 [alt_l]  [tab]  [ctrl_l] \x16 [ctrl_l] \x03 [alt_l]  [tab] 
+ [ctrl_l] \x16.pdf [alt_l]  [tab]  [alt_l]  [tab]  [alt_l]  [tab]  [tab]  [alt_l]  [tab]  [alt_l]  [tab]  [tab]  [ctrl_l] \x03 [alt_l]  [tab]  [alt_l]  [tab]  [ctrl_l] \x03 [alt_l]  [tab]  [tab]  [num_lock]  [alt_l]  [tab]  [num_lock]  [alt_l]  [tab]  [num_lock]  [alt_l]  [tab]  [tab]  [alt_l]  [tab]  [tab]  [num_lock]  [up]  [up]  [up]  [up] 
